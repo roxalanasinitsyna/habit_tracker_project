@@ -1,0 +1,135 @@
+\doxysection{Класс Habit}
+\hypertarget{class_habit}{}\label{class_habit}\index{Habit@{Habit}}
+
+
+Класс, представляющий одну привычку.  
+
+
+
+
+{\ttfamily \#include $<$habit.\+h$>$}
+
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{class_habit_a300356a74dfa68c609a7d1f6307e2ef3}{Habit}} (int id, std\+::string name, std\+::string unit)
+\begin{DoxyCompactList}\small\item\em Конструктор привычки. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{class_habit_af57affcdb20927fa93f62261ac73d8c2}{get\+Id}} () const
+\begin{DoxyCompactList}\small\item\em Возвращает идентификатор привычки. \end{DoxyCompactList}\item 
+const std\+::string \& \mbox{\hyperlink{class_habit_ada70c03e1ad6a4588748f514b45c49bf}{get\+Name}} () const
+\begin{DoxyCompactList}\small\item\em Возвращает название привычки. \end{DoxyCompactList}\item 
+const std\+::string \& \mbox{\hyperlink{class_habit_ae084a2cb246a056e47b8eaf0133f5a9a}{get\+Unit}} () const
+\begin{DoxyCompactList}\small\item\em Возвращает единицу измерения привычки. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_habit_ac313dbfec8d82ac1ec99c79d52c3fa4c}{set\+Name}} (const std\+::string \&name)
+\begin{DoxyCompactList}\small\item\em Устанавливает новое название привычки. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_habit_a1c129a247364044505be3c24e65e81f5}{set\+Unit}} (const std\+::string \&unit)
+\begin{DoxyCompactList}\small\item\em Устанавливает новую единицу измерения. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Класс, представляющий одну привычку. 
+
+Содержит уникальный идентификатор, название и единицу измерения. 
+
+\label{doc-constructors}
+\Hypertarget{class_habit_doc-constructors}
+\doxysubsection{Конструктор(ы)}
+\Hypertarget{class_habit_a300356a74dfa68c609a7d1f6307e2ef3}\index{Habit@{Habit}!Habit@{Habit}}
+\index{Habit@{Habit}!Habit@{Habit}}
+\doxysubsubsection{\texorpdfstring{Habit()}{Habit()}}
+{\footnotesize\ttfamily \label{class_habit_a300356a74dfa68c609a7d1f6307e2ef3} 
+Habit\+::\+Habit (\begin{DoxyParamCaption}\item[{int}]{id}{, }\item[{std\+::string}]{name}{, }\item[{std\+::string}]{unit}{}\end{DoxyParamCaption})}
+
+
+
+Конструктор привычки. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em id} & Уникальный идентификатор привычки. \\
+\hline
+{\em name} & Название привычки. \\
+\hline
+{\em unit} & Единица измерения (например, "{}страниц"{}, "{}стаканов"{}). \\
+\hline
+\end{DoxyParams}
+
+
+\label{doc-func-members}
+\Hypertarget{class_habit_doc-func-members}
+\doxysubsection{Методы}
+\Hypertarget{class_habit_af57affcdb20927fa93f62261ac73d8c2}\index{Habit@{Habit}!getId@{getId}}
+\index{getId@{getId}!Habit@{Habit}}
+\doxysubsubsection{\texorpdfstring{getId()}{getId()}}
+{\footnotesize\ttfamily \label{class_habit_af57affcdb20927fa93f62261ac73d8c2} 
+int Habit\+::get\+Id (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+Возвращает идентификатор привычки. 
+
+\begin{DoxyReturn}{Возвращает}
+int Идентификатор. 
+\end{DoxyReturn}
+\Hypertarget{class_habit_ada70c03e1ad6a4588748f514b45c49bf}\index{Habit@{Habit}!getName@{getName}}
+\index{getName@{getName}!Habit@{Habit}}
+\doxysubsubsection{\texorpdfstring{getName()}{getName()}}
+{\footnotesize\ttfamily \label{class_habit_ada70c03e1ad6a4588748f514b45c49bf} 
+const std\+::string \& Habit\+::get\+Name (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+Возвращает название привычки. 
+
+\begin{DoxyReturn}{Возвращает}
+const std\+::string\& Название. 
+\end{DoxyReturn}
+\Hypertarget{class_habit_ae084a2cb246a056e47b8eaf0133f5a9a}\index{Habit@{Habit}!getUnit@{getUnit}}
+\index{getUnit@{getUnit}!Habit@{Habit}}
+\doxysubsubsection{\texorpdfstring{getUnit()}{getUnit()}}
+{\footnotesize\ttfamily \label{class_habit_ae084a2cb246a056e47b8eaf0133f5a9a} 
+const std\+::string \& Habit\+::get\+Unit (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+Возвращает единицу измерения привычки. 
+
+\begin{DoxyReturn}{Возвращает}
+const std\+::string\& Единица измерения. 
+\end{DoxyReturn}
+\Hypertarget{class_habit_ac313dbfec8d82ac1ec99c79d52c3fa4c}\index{Habit@{Habit}!setName@{setName}}
+\index{setName@{setName}!Habit@{Habit}}
+\doxysubsubsection{\texorpdfstring{setName()}{setName()}}
+{\footnotesize\ttfamily \label{class_habit_ac313dbfec8d82ac1ec99c79d52c3fa4c} 
+void Habit\+::set\+Name (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{name}{}\end{DoxyParamCaption})}
+
+
+
+Устанавливает новое название привычки. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em name} & Новое название. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_habit_a1c129a247364044505be3c24e65e81f5}\index{Habit@{Habit}!setUnit@{setUnit}}
+\index{setUnit@{setUnit}!Habit@{Habit}}
+\doxysubsubsection{\texorpdfstring{setUnit()}{setUnit()}}
+{\footnotesize\ttfamily \label{class_habit_a1c129a247364044505be3c24e65e81f5} 
+void Habit\+::set\+Unit (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{unit}{}\end{DoxyParamCaption})}
+
+
+
+Устанавливает новую единицу измерения. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em unit} & Новая единица измерения. \\
+\hline
+\end{DoxyParams}
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+src/habit.\+h\item 
+src/habit.\+cpp\end{DoxyCompactItemize}

@@ -1,0 +1,309 @@
+\doxysection{Класс Tracker}
+\hypertarget{class_tracker}{}\label{class_tracker}\index{Tracker@{Tracker}}
+
+
+Ядро логики трекера привычек.  
+
+
+
+
+{\ttfamily \#include $<$tracker.\+h$>$}
+
+\doxysubsubsection*{Открытые члены}
+\begin{DoxyCompactItemize}
+\item 
+int \mbox{\hyperlink{class_tracker_ac8fe999beefa67cfefd98c254cc79a45}{add\+Habit}} (const std\+::string \&name, const std\+::string \&unit)
+\begin{DoxyCompactList}\small\item\em Добавляет новую привычку. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_tracker_a9bb8d5297dc526eb04c371cf9a44471f}{mark\+Habit}} (int habit\+\_\+id, const std\+::string \&date, int amount)
+\begin{DoxyCompactList}\small\item\em Отмечает выполнение привычки в указанную дату. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_tracker_abb26125230b0c042523c61a84c429d04}{edit\+Mark}} (int habit\+\_\+id, const std\+::string \&date, int new\+\_\+amount)
+\begin{DoxyCompactList}\small\item\em Редактирует количество выполнений для указанной даты. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_tracker_a906b6cf1201570db814dc6825ab2273c}{edit\+Habit\+Name}} (int habit\+\_\+id, const std\+::string \&new\+\_\+name)
+\begin{DoxyCompactList}\small\item\em Редактирует название привычки. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_tracker_ad859af9acdc36b0aed5a98a72eaacc7c}{edit\+Habit\+Unit}} (int habit\+\_\+id, const std\+::string \&new\+\_\+unit)
+\begin{DoxyCompactList}\small\item\em Редактирует единицу измерения привычки. \end{DoxyCompactList}\item 
+std\+::vector$<$ std\+::pair$<$ \mbox{\hyperlink{class_habit}{Habit}}, int $>$ $>$ \mbox{\hyperlink{class_tracker_a318fa4de6b5929a144e69b65c3983236}{get\+Top\+Habits}} (int n) const
+\begin{DoxyCompactList}\small\item\em Возвращает топ-\/n привычек по суммарному количеству выполнений. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{class_tracker_a52fe8a18047fe566020b4968a2c1e690}{get\+Streak}} (int habit\+\_\+id) const
+\begin{DoxyCompactList}\small\item\em Вычисляет страйк (количество дней подряд) для привычки. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{struct_habit_stats}{Habit\+Stats}} \mbox{\hyperlink{class_tracker_abec432d7a32ea65f5175fc3f06fb0d5b}{get\+Habit\+Stats}} (int habit\+\_\+id) const
+\begin{DoxyCompactList}\small\item\em Возвращает статистику по привычке. \end{DoxyCompactList}\item 
+const std\+::vector$<$ \mbox{\hyperlink{class_habit}{Habit}} $>$ \& \mbox{\hyperlink{class_tracker_a92043322df331682bb869a4ec37056ca}{get\+Habits}} () const
+\begin{DoxyCompactList}\small\item\em Возвращает константную ссылку на список привычек. \end{DoxyCompactList}\item 
+const std\+::map$<$ int, std\+::map$<$ std\+::string, int $>$ $>$ \& \mbox{\hyperlink{class_tracker_a1918e80261a19d7007b5ec9f2a6a4cf8}{get\+Marks}} () const
+\begin{DoxyCompactList}\small\item\em Возвращает константную ссылку на данные отметок. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{class_tracker_a5db01a05151a7b25395c7d79ddd3a3b9}{load\+Data}} (std\+::vector$<$ \mbox{\hyperlink{class_habit}{Habit}} $>$ habits, std\+::map$<$ int, std\+::map$<$ std\+::string, int $>$ $>$ marks)
+\begin{DoxyCompactList}\small\item\em Загружает данные в трекер из готовых структур. \end{DoxyCompactList}\item 
+const \mbox{\hyperlink{class_habit}{Habit}} \& \mbox{\hyperlink{class_tracker_ac07cc63fb205584a97640bc6cb51ef80}{find\+Habit}} (int habit\+\_\+id) const
+\begin{DoxyCompactList}\small\item\em Находит привычку по идентификатору. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Ядро логики трекера привычек. 
+
+Управляет списком привычек и ежедневными отметками. Не зависит от ввода-\/вывода — данные передаются и забираются через методы. 
+
+\label{doc-func-members}
+\Hypertarget{class_tracker_doc-func-members}
+\doxysubsection{Методы}
+\Hypertarget{class_tracker_ac8fe999beefa67cfefd98c254cc79a45}\index{Tracker@{Tracker}!addHabit@{addHabit}}
+\index{addHabit@{addHabit}!Tracker@{Tracker}}
+\doxysubsubsection{\texorpdfstring{addHabit()}{addHabit()}}
+{\footnotesize\ttfamily \label{class_tracker_ac8fe999beefa67cfefd98c254cc79a45} 
+int Tracker\+::add\+Habit (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{name}{, }\item[{const std\+::string \&}]{unit}{}\end{DoxyParamCaption})}
+
+
+
+Добавляет новую привычку. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em name} & Название привычки. \\
+\hline
+{\em unit} & Единица измерения. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+int Идентификатор созданной привычки. 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{class_validation_error}{Validation\+Error}} & если название пустое. \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{class_tracker_a906b6cf1201570db814dc6825ab2273c}\index{Tracker@{Tracker}!editHabitName@{editHabitName}}
+\index{editHabitName@{editHabitName}!Tracker@{Tracker}}
+\doxysubsubsection{\texorpdfstring{editHabitName()}{editHabitName()}}
+{\footnotesize\ttfamily \label{class_tracker_a906b6cf1201570db814dc6825ab2273c} 
+void Tracker\+::edit\+Habit\+Name (\begin{DoxyParamCaption}\item[{int}]{habit\+\_\+id}{, }\item[{const std\+::string \&}]{new\+\_\+name}{}\end{DoxyParamCaption})}
+
+
+
+Редактирует название привычки. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em habit\+\_\+id} & Идентификатор привычки. \\
+\hline
+{\em new\+\_\+name} & Новое название. \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{class_not_found_error}{Not\+Found\+Error}} & если привычка не найдена. \\
+\hline
+{\em \doxylink{class_validation_error}{Validation\+Error}} & если название пустое. \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{class_tracker_ad859af9acdc36b0aed5a98a72eaacc7c}\index{Tracker@{Tracker}!editHabitUnit@{editHabitUnit}}
+\index{editHabitUnit@{editHabitUnit}!Tracker@{Tracker}}
+\doxysubsubsection{\texorpdfstring{editHabitUnit()}{editHabitUnit()}}
+{\footnotesize\ttfamily \label{class_tracker_ad859af9acdc36b0aed5a98a72eaacc7c} 
+void Tracker\+::edit\+Habit\+Unit (\begin{DoxyParamCaption}\item[{int}]{habit\+\_\+id}{, }\item[{const std\+::string \&}]{new\+\_\+unit}{}\end{DoxyParamCaption})}
+
+
+
+Редактирует единицу измерения привычки. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em habit\+\_\+id} & Идентификатор привычки. \\
+\hline
+{\em new\+\_\+unit} & Новая единица измерения. \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{class_not_found_error}{Not\+Found\+Error}} & если привычка не найдена. \\
+\hline
+{\em \doxylink{class_validation_error}{Validation\+Error}} & если единица измерения пустая. \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{class_tracker_abb26125230b0c042523c61a84c429d04}\index{Tracker@{Tracker}!editMark@{editMark}}
+\index{editMark@{editMark}!Tracker@{Tracker}}
+\doxysubsubsection{\texorpdfstring{editMark()}{editMark()}}
+{\footnotesize\ttfamily \label{class_tracker_abb26125230b0c042523c61a84c429d04} 
+void Tracker\+::edit\+Mark (\begin{DoxyParamCaption}\item[{int}]{habit\+\_\+id}{, }\item[{const std\+::string \&}]{date}{, }\item[{int}]{new\+\_\+amount}{}\end{DoxyParamCaption})}
+
+
+
+Редактирует количество выполнений для указанной даты. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em habit\+\_\+id} & Идентификатор привычки. \\
+\hline
+{\em date} & Дата в формате YYYY-\/\+MM-\/\+DD. \\
+\hline
+{\em new\+\_\+amount} & Новое количество. \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{class_not_found_error}{Not\+Found\+Error}} & если привычка или отметка не найдены. \\
+\hline
+{\em \doxylink{class_validation_error}{Validation\+Error}} & если new\+\_\+amount \texorpdfstring{$<$}{<}= 0 или дата некорректна. \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{class_tracker_ac07cc63fb205584a97640bc6cb51ef80}\index{Tracker@{Tracker}!findHabit@{findHabit}}
+\index{findHabit@{findHabit}!Tracker@{Tracker}}
+\doxysubsubsection{\texorpdfstring{findHabit()}{findHabit()}}
+{\footnotesize\ttfamily \label{class_tracker_ac07cc63fb205584a97640bc6cb51ef80} 
+const \mbox{\hyperlink{class_habit}{Habit}} \& Tracker\+::find\+Habit (\begin{DoxyParamCaption}\item[{int}]{habit\+\_\+id}{}\end{DoxyParamCaption}) const}
+
+
+
+Находит привычку по идентификатору. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em habit\+\_\+id} & Идентификатор привычки. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+const \doxylink{class_habit}{Habit}\& Ссылка на найденную привычку. 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{class_not_found_error}{Not\+Found\+Error}} & если привычка не найдена. \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{class_tracker_a92043322df331682bb869a4ec37056ca}\index{Tracker@{Tracker}!getHabits@{getHabits}}
+\index{getHabits@{getHabits}!Tracker@{Tracker}}
+\doxysubsubsection{\texorpdfstring{getHabits()}{getHabits()}}
+{\footnotesize\ttfamily \label{class_tracker_a92043322df331682bb869a4ec37056ca} 
+const std\+::vector$<$ \mbox{\hyperlink{class_habit}{Habit}} $>$ \& Tracker\+::get\+Habits (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+Возвращает константную ссылку на список привычек. 
+
+\begin{DoxyReturn}{Возвращает}
+const std\+::vector$<$\+Habit$>$\& Список привычек. 
+\end{DoxyReturn}
+\Hypertarget{class_tracker_abec432d7a32ea65f5175fc3f06fb0d5b}\index{Tracker@{Tracker}!getHabitStats@{getHabitStats}}
+\index{getHabitStats@{getHabitStats}!Tracker@{Tracker}}
+\doxysubsubsection{\texorpdfstring{getHabitStats()}{getHabitStats()}}
+{\footnotesize\ttfamily \label{class_tracker_abec432d7a32ea65f5175fc3f06fb0d5b} 
+\mbox{\hyperlink{struct_habit_stats}{Habit\+Stats}} Tracker\+::get\+Habit\+Stats (\begin{DoxyParamCaption}\item[{int}]{habit\+\_\+id}{}\end{DoxyParamCaption}) const}
+
+
+
+Возвращает статистику по привычке. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em habit\+\_\+id} & Идентификатор привычки. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+\doxylink{struct_habit_stats}{Habit\+Stats} Структура с общей статистикой. 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{class_not_found_error}{Not\+Found\+Error}} & если привычка не найдена. \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{class_tracker_a1918e80261a19d7007b5ec9f2a6a4cf8}\index{Tracker@{Tracker}!getMarks@{getMarks}}
+\index{getMarks@{getMarks}!Tracker@{Tracker}}
+\doxysubsubsection{\texorpdfstring{getMarks()}{getMarks()}}
+{\footnotesize\ttfamily \label{class_tracker_a1918e80261a19d7007b5ec9f2a6a4cf8} 
+const std\+::map$<$ int, std\+::map$<$ std\+::string, int $>$ $>$ \& Tracker\+::get\+Marks (\begin{DoxyParamCaption}{}{}\end{DoxyParamCaption}) const}
+
+
+
+Возвращает константную ссылку на данные отметок. 
+
+\begin{DoxyReturn}{Возвращает}
+const std\+::map$<$int, std\+::map$<$std\+::string, int$>$$>$\& Отметки. 
+\end{DoxyReturn}
+\Hypertarget{class_tracker_a52fe8a18047fe566020b4968a2c1e690}\index{Tracker@{Tracker}!getStreak@{getStreak}}
+\index{getStreak@{getStreak}!Tracker@{Tracker}}
+\doxysubsubsection{\texorpdfstring{getStreak()}{getStreak()}}
+{\footnotesize\ttfamily \label{class_tracker_a52fe8a18047fe566020b4968a2c1e690} 
+int Tracker\+::get\+Streak (\begin{DoxyParamCaption}\item[{int}]{habit\+\_\+id}{}\end{DoxyParamCaption}) const}
+
+
+
+Вычисляет страйк (количество дней подряд) для привычки. 
+
+Страйк считается от самой поздней даты отметки назад. 
+\begin{DoxyParams}{Аргументы}
+{\em habit\+\_\+id} & Идентификатор привычки. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+int Количество дней подряд, начиная с последней отметки. 
+\end{DoxyReturn}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{class_not_found_error}{Not\+Found\+Error}} & если привычка не найдена. \\
+\hline
+\end{DoxyExceptions}
+\Hypertarget{class_tracker_a318fa4de6b5929a144e69b65c3983236}\index{Tracker@{Tracker}!getTopHabits@{getTopHabits}}
+\index{getTopHabits@{getTopHabits}!Tracker@{Tracker}}
+\doxysubsubsection{\texorpdfstring{getTopHabits()}{getTopHabits()}}
+{\footnotesize\ttfamily \label{class_tracker_a318fa4de6b5929a144e69b65c3983236} 
+std\+::vector$<$ std\+::pair$<$ \mbox{\hyperlink{class_habit}{Habit}}, int $>$ $>$ Tracker\+::get\+Top\+Habits (\begin{DoxyParamCaption}\item[{int}]{n}{}\end{DoxyParamCaption}) const}
+
+
+
+Возвращает топ-\/n привычек по суммарному количеству выполнений. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em n} & Количество привычек в топе. \\
+\hline
+\end{DoxyParams}
+\begin{DoxyReturn}{Возвращает}
+std\+::vector$<$std\+::pair$<$\+Habit, int$>$$>$ Вектор пар (привычка, сумма). 
+\end{DoxyReturn}
+\Hypertarget{class_tracker_a5db01a05151a7b25395c7d79ddd3a3b9}\index{Tracker@{Tracker}!loadData@{loadData}}
+\index{loadData@{loadData}!Tracker@{Tracker}}
+\doxysubsubsection{\texorpdfstring{loadData()}{loadData()}}
+{\footnotesize\ttfamily \label{class_tracker_a5db01a05151a7b25395c7d79ddd3a3b9} 
+void Tracker\+::load\+Data (\begin{DoxyParamCaption}\item[{std\+::vector$<$ \mbox{\hyperlink{class_habit}{Habit}} $>$}]{habits}{, }\item[{std\+::map$<$ int, std\+::map$<$ std\+::string, int $>$ $>$}]{marks}{}\end{DoxyParamCaption})}
+
+
+
+Загружает данные в трекер из готовых структур. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em habits} & Список привычек. \\
+\hline
+{\em marks} & Карта отметок. \\
+\hline
+\end{DoxyParams}
+\Hypertarget{class_tracker_a9bb8d5297dc526eb04c371cf9a44471f}\index{Tracker@{Tracker}!markHabit@{markHabit}}
+\index{markHabit@{markHabit}!Tracker@{Tracker}}
+\doxysubsubsection{\texorpdfstring{markHabit()}{markHabit()}}
+{\footnotesize\ttfamily \label{class_tracker_a9bb8d5297dc526eb04c371cf9a44471f} 
+void Tracker\+::mark\+Habit (\begin{DoxyParamCaption}\item[{int}]{habit\+\_\+id}{, }\item[{const std\+::string \&}]{date}{, }\item[{int}]{amount}{}\end{DoxyParamCaption})}
+
+
+
+Отмечает выполнение привычки в указанную дату. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em habit\+\_\+id} & Идентификатор привычки. \\
+\hline
+{\em date} & Дата в формате YYYY-\/\+MM-\/\+DD. \\
+\hline
+{\em amount} & Выполненное количество единиц. \\
+\hline
+\end{DoxyParams}
+
+\begin{DoxyExceptions}{Исключения}
+{\em \doxylink{class_not_found_error}{Not\+Found\+Error}} & если привычка с habit\+\_\+id не найдена. \\
+\hline
+{\em \doxylink{class_validation_error}{Validation\+Error}} & если amount \texorpdfstring{$<$}{<}= 0 или дата некорректна. \\
+\hline
+\end{DoxyExceptions}
+
+
+Объявления и описания членов классов находятся в файлах\+:\begin{DoxyCompactItemize}
+\item 
+src/tracker.\+h\item 
+src/tracker.\+cpp\end{DoxyCompactItemize}

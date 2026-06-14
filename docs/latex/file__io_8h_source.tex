@@ -1,0 +1,25 @@
+\doxysection{file\+\_\+io.\+h}
+\hypertarget{file__io_8h_source}{}\label{file__io_8h_source}\index{src/file\_io.h@{src/file\_io.h}}
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00001\ \textcolor{preprocessor}{\#ifndef\ HABIT\_TRACKER\_FILE\_IO\_H}}
+\DoxyCodeLine{00002\ \textcolor{preprocessor}{\#define\ HABIT\_TRACKER\_FILE\_IO\_H}}
+\DoxyCodeLine{00003\ }
+\DoxyCodeLine{00004\ \textcolor{preprocessor}{\#include\ <map>}}
+\DoxyCodeLine{00005\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{00006\ \textcolor{preprocessor}{\#include\ <vector>}}
+\DoxyCodeLine{00007\ }
+\DoxyCodeLine{00008\ \textcolor{preprocessor}{\#include\ "{}habit.h"{}}}
+\DoxyCodeLine{00009\ }
+\DoxyCodeLine{00019\ std::vector<Habit>\ readHabits(\textcolor{keyword}{const}\ std::string\&\ path);}
+\DoxyCodeLine{00020\ }
+\DoxyCodeLine{00030\ std::map<int,\ std::map<std::string,\ int>>\ readMarks(\textcolor{keyword}{const}\ std::string\&\ path);}
+\DoxyCodeLine{00031\ }
+\DoxyCodeLine{00038\ \textcolor{keywordtype}{void}\ writeHabits(\textcolor{keyword}{const}\ std::string\&\ path,\ \textcolor{keyword}{const}\ std::vector<Habit>\&\ habits);}
+\DoxyCodeLine{00039\ }
+\DoxyCodeLine{00046\ \textcolor{keywordtype}{void}\ writeMarks(\textcolor{keyword}{const}\ std::string\&\ path,}
+\DoxyCodeLine{00047\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ std::map<\textcolor{keywordtype}{int},\ std::map<std::string,\ int>>\&\ marks);}
+\DoxyCodeLine{00048\ }
+\DoxyCodeLine{00049\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

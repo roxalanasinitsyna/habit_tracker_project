@@ -1,0 +1,180 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.15.0"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Habit Tracker: Исходный файл src/tracker.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Habit Tracker
+   </div>
+   <div id="projectbrief">������ �������� �� C++</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.15.0 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Поиск',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('tracker_8h_source.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">tracker.h</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#ifndef HABIT_TRACKER_TRACKER_H</span></div>
+<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#define HABIT_TRACKER_TRACKER_H</span></div>
+<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span> </div>
+<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;map&gt;</span></div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &lt;utility&gt;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="preprocessor">#include &lt;vector&gt;</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span> </div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#include &quot;habit.h&quot;</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span></div>
+<div class="foldopen" id="foldopen00014" data-start="{" data-end="};">
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno"><a class="line" href="struct_habit_stats.html">   14</a></span><span class="keyword">struct </span><a class="code hl_struct" href="struct_habit_stats.html">HabitStats</a> {</div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno"><a class="line" href="struct_habit_stats.html#a2d5f84618c0b644515127468edb4b9ee">   15</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="struct_habit_stats.html#a2d5f84618c0b644515127468edb4b9ee">total_units</a>;      </div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno"><a class="line" href="struct_habit_stats.html#a308f843eff23e62bcd923bbfa16b9622">   16</a></span>    <span class="keywordtype">double</span> <a class="code hl_variable" href="struct_habit_stats.html#a308f843eff23e62bcd923bbfa16b9622">avg_per_day</a>;   </div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno"><a class="line" href="struct_habit_stats.html#a48ad83f92a649dfcd4673af26cf639fd">   17</a></span>    <span class="keywordtype">int</span> <a class="code hl_variable" href="struct_habit_stats.html#a48ad83f92a649dfcd4673af26cf639fd">total_days</a>;       </div>
+<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span>};</div>
+</div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span></div>
+<div class="foldopen" id="foldopen00026" data-start="{" data-end="};">
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno"><a class="line" href="class_tracker.html">   26</a></span><span class="keyword">class </span><a class="code hl_class" href="class_tracker.html">Tracker</a> {</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="class_tracker.html#ac8fe999beefa67cfefd98c254cc79a45">addHabit</a>(<span class="keyword">const</span> std::string&amp; name, <span class="keyword">const</span> std::string&amp; unit);</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span></div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_tracker.html#a9bb8d5297dc526eb04c371cf9a44471f">markHabit</a>(<span class="keywordtype">int</span> habit_id, <span class="keyword">const</span> std::string&amp; date, <span class="keywordtype">int</span> amount);</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span></div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_tracker.html#abb26125230b0c042523c61a84c429d04">editMark</a>(<span class="keywordtype">int</span> habit_id, <span class="keyword">const</span> std::string&amp; date, <span class="keywordtype">int</span> new_amount);</div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span></div>
+<div class="line"><a id="l00064" name="l00064"></a><span class="lineno">   64</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_tracker.html#a906b6cf1201570db814dc6825ab2273c">editHabitName</a>(<span class="keywordtype">int</span> habit_id, <span class="keyword">const</span> std::string&amp; new_name);</div>
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno">   65</span></div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_tracker.html#ad859af9acdc36b0aed5a98a72eaacc7c">editHabitUnit</a>(<span class="keywordtype">int</span> habit_id, <span class="keyword">const</span> std::string&amp; new_unit);</div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span></div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span>    std::vector&lt;std::pair&lt;Habit, int&gt;&gt; <a class="code hl_function" href="class_tracker.html#a318fa4de6b5929a144e69b65c3983236">getTopHabits</a>(<span class="keywordtype">int</span> n) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span></div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span>    <span class="keywordtype">int</span> <a class="code hl_function" href="class_tracker.html#a52fe8a18047fe566020b4968a2c1e690">getStreak</a>(<span class="keywordtype">int</span> habit_id) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span></div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span>    <a class="code hl_struct" href="struct_habit_stats.html">HabitStats</a> <a class="code hl_function" href="class_tracker.html#abec432d7a32ea65f5175fc3f06fb0d5b">getHabitStats</a>(<span class="keywordtype">int</span> habit_id) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span></div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span>    <span class="keyword">const</span> std::vector&lt;Habit&gt;&amp; <a class="code hl_function" href="class_tracker.html#a92043322df331682bb869a4ec37056ca">getHabits</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span></div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span>    <span class="keyword">const</span> std::map&lt;int, std::map&lt;std::string, int&gt;&gt;&amp; <a class="code hl_function" href="class_tracker.html#a1918e80261a19d7007b5ec9f2a6a4cf8">getMarks</a>() <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span></div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno">  117</span>    <span class="keywordtype">void</span> <a class="code hl_function" href="class_tracker.html#a5db01a05151a7b25395c7d79ddd3a3b9">loadData</a>(std::vector&lt;Habit&gt; habits,</div>
+<div class="line"><a id="l00118" name="l00118"></a><span class="lineno">  118</span>                  std::map&lt;<span class="keywordtype">int</span>, std::map&lt;std::string, int&gt;&gt; marks);</div>
+<div class="line"><a id="l00119" name="l00119"></a><span class="lineno">  119</span></div>
+<div class="line"><a id="l00126" name="l00126"></a><span class="lineno">  126</span>    <span class="keyword">const</span> <a class="code hl_class" href="class_habit.html">Habit</a>&amp; <a class="code hl_function" href="class_tracker.html#ac07cc63fb205584a97640bc6cb51ef80">findHabit</a>(<span class="keywordtype">int</span> habit_id) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00127" name="l00127"></a><span class="lineno">  127</span> </div>
+<div class="line"><a id="l00128" name="l00128"></a><span class="lineno">  128</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00129" name="l00129"></a><span class="lineno">  129</span>    std::vector&lt;Habit&gt; habits_;</div>
+<div class="line"><a id="l00130" name="l00130"></a><span class="lineno">  130</span>    std::map&lt;int, std::map&lt;std::string, int&gt;&gt; marks_;</div>
+<div class="line"><a id="l00131" name="l00131"></a><span class="lineno">  131</span>    <span class="keywordtype">int</span> next_id_ = 1;</div>
+<div class="line"><a id="l00132" name="l00132"></a><span class="lineno">  132</span></div>
+<div class="line"><a id="l00138" name="l00138"></a><span class="lineno">  138</span>    <span class="keywordtype">bool</span> isValidDate(<span class="keyword">const</span> std::string&amp; date) <span class="keyword">const</span>;</div>
+<div class="line"><a id="l00139" name="l00139"></a><span class="lineno">  139</span>};</div>
+</div>
+<div class="line"><a id="l00140" name="l00140"></a><span class="lineno">  140</span> </div>
+<div class="line"><a id="l00141" name="l00141"></a><span class="lineno">  141</span><span class="preprocessor">#endif</span></div>
+<div class="ttc" id="aclass_habit_html"><div class="ttname"><a href="class_habit.html">Habit</a></div><div class="ttdoc">Класс, представляющий одну привычку.</div><div class="ttdef"><b>Определения</b> habit.h:11</div></div>
+<div class="ttc" id="aclass_tracker_html"><div class="ttname"><a href="class_tracker.html">Tracker</a></div><div class="ttdoc">Ядро логики трекера привычек.</div><div class="ttdef"><b>Определения</b> tracker.h:26</div></div>
+<div class="ttc" id="aclass_tracker_html_a1918e80261a19d7007b5ec9f2a6a4cf8"><div class="ttname"><a href="class_tracker.html#a1918e80261a19d7007b5ec9f2a6a4cf8">Tracker::getMarks</a></div><div class="ttdeci">const std::map&lt; int, std::map&lt; std::string, int &gt; &gt; &amp; getMarks() const</div><div class="ttdoc">Возвращает константную ссылку на данные отметок.</div><div class="ttdef"><b>Определения</b> tracker.cpp:203</div></div>
+<div class="ttc" id="aclass_tracker_html_a318fa4de6b5929a144e69b65c3983236"><div class="ttname"><a href="class_tracker.html#a318fa4de6b5929a144e69b65c3983236">Tracker::getTopHabits</a></div><div class="ttdeci">std::vector&lt; std::pair&lt; Habit, int &gt; &gt; getTopHabits(int n) const</div><div class="ttdoc">Возвращает топ-n привычек по суммарному количеству выполнений.</div><div class="ttdef"><b>Определения</b> tracker.cpp:105</div></div>
+<div class="ttc" id="aclass_tracker_html_a52fe8a18047fe566020b4968a2c1e690"><div class="ttname"><a href="class_tracker.html#a52fe8a18047fe566020b4968a2c1e690">Tracker::getStreak</a></div><div class="ttdeci">int getStreak(int habit_id) const</div><div class="ttdoc">Вычисляет страйк (количество дней подряд) для привычки.</div><div class="ttdef"><b>Определения</b> tracker.cpp:131</div></div>
+<div class="ttc" id="aclass_tracker_html_a5db01a05151a7b25395c7d79ddd3a3b9"><div class="ttname"><a href="class_tracker.html#a5db01a05151a7b25395c7d79ddd3a3b9">Tracker::loadData</a></div><div class="ttdeci">void loadData(std::vector&lt; Habit &gt; habits, std::map&lt; int, std::map&lt; std::string, int &gt; &gt; marks)</div><div class="ttdoc">Загружает данные в трекер из готовых структур.</div><div class="ttdef"><b>Определения</b> tracker.cpp:207</div></div>
+<div class="ttc" id="aclass_tracker_html_a906b6cf1201570db814dc6825ab2273c"><div class="ttname"><a href="class_tracker.html#a906b6cf1201570db814dc6825ab2273c">Tracker::editHabitName</a></div><div class="ttdeci">void editHabitName(int habit_id, const std::string &amp;new_name)</div><div class="ttdoc">Редактирует название привычки.</div><div class="ttdef"><b>Определения</b> tracker.cpp:79</div></div>
+<div class="ttc" id="aclass_tracker_html_a92043322df331682bb869a4ec37056ca"><div class="ttname"><a href="class_tracker.html#a92043322df331682bb869a4ec37056ca">Tracker::getHabits</a></div><div class="ttdeci">const std::vector&lt; Habit &gt; &amp; getHabits() const</div><div class="ttdoc">Возвращает константную ссылку на список привычек.</div><div class="ttdef"><b>Определения</b> tracker.cpp:201</div></div>
+<div class="ttc" id="aclass_tracker_html_a9bb8d5297dc526eb04c371cf9a44471f"><div class="ttname"><a href="class_tracker.html#a9bb8d5297dc526eb04c371cf9a44471f">Tracker::markHabit</a></div><div class="ttdeci">void markHabit(int habit_id, const std::string &amp;date, int amount)</div><div class="ttdoc">Отмечает выполнение привычки в указанную дату.</div><div class="ttdef"><b>Определения</b> tracker.cpp:49</div></div>
+<div class="ttc" id="aclass_tracker_html_abb26125230b0c042523c61a84c429d04"><div class="ttname"><a href="class_tracker.html#abb26125230b0c042523c61a84c429d04">Tracker::editMark</a></div><div class="ttdeci">void editMark(int habit_id, const std::string &amp;date, int new_amount)</div><div class="ttdoc">Редактирует количество выполнений для указанной даты.</div><div class="ttdef"><b>Определения</b> tracker.cpp:60</div></div>
+<div class="ttc" id="aclass_tracker_html_abec432d7a32ea65f5175fc3f06fb0d5b"><div class="ttname"><a href="class_tracker.html#abec432d7a32ea65f5175fc3f06fb0d5b">Tracker::getHabitStats</a></div><div class="ttdeci">HabitStats getHabitStats(int habit_id) const</div><div class="ttdoc">Возвращает статистику по привычке.</div><div class="ttdef"><b>Определения</b> tracker.cpp:183</div></div>
+<div class="ttc" id="aclass_tracker_html_ac07cc63fb205584a97640bc6cb51ef80"><div class="ttname"><a href="class_tracker.html#ac07cc63fb205584a97640bc6cb51ef80">Tracker::findHabit</a></div><div class="ttdeci">const Habit &amp; findHabit(int habit_id) const</div><div class="ttdoc">Находит привычку по идентификатору.</div><div class="ttdef"><b>Определения</b> tracker.cpp:219</div></div>
+<div class="ttc" id="aclass_tracker_html_ac8fe999beefa67cfefd98c254cc79a45"><div class="ttname"><a href="class_tracker.html#ac8fe999beefa67cfefd98c254cc79a45">Tracker::addHabit</a></div><div class="ttdeci">int addHabit(const std::string &amp;name, const std::string &amp;unit)</div><div class="ttdoc">Добавляет новую привычку.</div><div class="ttdef"><b>Определения</b> tracker.cpp:37</div></div>
+<div class="ttc" id="aclass_tracker_html_ad859af9acdc36b0aed5a98a72eaacc7c"><div class="ttname"><a href="class_tracker.html#ad859af9acdc36b0aed5a98a72eaacc7c">Tracker::editHabitUnit</a></div><div class="ttdeci">void editHabitUnit(int habit_id, const std::string &amp;new_unit)</div><div class="ttdoc">Редактирует единицу измерения привычки.</div><div class="ttdef"><b>Определения</b> tracker.cpp:92</div></div>
+<div class="ttc" id="astruct_habit_stats_html"><div class="ttname"><a href="struct_habit_stats.html">HabitStats</a></div><div class="ttdoc">Структура для хранения статистики по привычке.</div><div class="ttdef"><b>Определения</b> tracker.h:14</div></div>
+<div class="ttc" id="astruct_habit_stats_html_a2d5f84618c0b644515127468edb4b9ee"><div class="ttname"><a href="struct_habit_stats.html#a2d5f84618c0b644515127468edb4b9ee">HabitStats::total_units</a></div><div class="ttdeci">int total_units</div><div class="ttdoc">Общее количество единиц</div><div class="ttdef"><b>Определения</b> tracker.h:15</div></div>
+<div class="ttc" id="astruct_habit_stats_html_a308f843eff23e62bcd923bbfa16b9622"><div class="ttname"><a href="struct_habit_stats.html#a308f843eff23e62bcd923bbfa16b9622">HabitStats::avg_per_day</a></div><div class="ttdeci">double avg_per_day</div><div class="ttdoc">Среднее количество в день</div><div class="ttdef"><b>Определения</b> tracker.h:16</div></div>
+<div class="ttc" id="astruct_habit_stats_html_a48ad83f92a649dfcd4673af26cf639fd"><div class="ttname"><a href="struct_habit_stats.html#a48ad83f92a649dfcd4673af26cf639fd">HabitStats::total_days</a></div><div class="ttdeci">int total_days</div><div class="ttdoc">Количество дней с отметками</div><div class="ttdef"><b>Определения</b> tracker.h:17</div></div>
+</div><!-- fragment --></div><!-- contents -->
+</div><!-- doc-content -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><b>src</b></li><li class="navelem"><b>tracker.h</b></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
+  </ul>
+</div>
+</body>
+</html>
