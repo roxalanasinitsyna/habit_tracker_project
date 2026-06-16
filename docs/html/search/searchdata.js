@@ -2,23 +2,26 @@ var indexSectionsWithContent =
 {
   0: "aefghlmnpstv",
   1: "fhnptv",
-  2: "aefghlms",
-  3: "at"
+  2: "e",
+  3: "aefghlmnpsv",
+  4: "at"
 };
 
 var indexSectionNames =
 {
   0: "all",
   1: "classes",
-  2: "functions",
-  3: "variables"
+  2: "files",
+  3: "functions",
+  4: "variables"
 };
 
 var indexSectionLabels =
 {
   0: "Указатель",
   1: "Классы",
-  2: "Функции",
-  3: "Переменные"
+  2: "Файлы",
+  3: "Функции",
+  4: "Переменные"
 };
 

@@ -1,5 +1,14 @@
 \doxysection{Класс Validation\+Error}
 \hypertarget{class_validation_error}{}\label{class_validation_error}\index{ValidationError@{ValidationError}}
+
+
+Ошибка валидации данных.  
+
+
+
+
+{\ttfamily \#include $<$exceptions.\+h$>$}
+
 Граф наследования\+:Validation\+Error\+:\begin{figure}[H]
 \begin{center}
 \leavevmode
@@ -9,11 +18,40 @@
 \doxysubsubsection*{Открытые члены}
 \begin{DoxyCompactItemize}
 \item 
-\Hypertarget{class_validation_error_adf8388fb3526b2a41a4ac7642f58f33e}\label{class_validation_error_adf8388fb3526b2a41a4ac7642f58f33e} 
-{\bfseries Validation\+Error} (const std\+::string \&msg)
-\end{DoxyCompactItemize}
+\mbox{\hyperlink{class_validation_error_adf8388fb3526b2a41a4ac7642f58f33e}{Validation\+Error}} (const std\+::string \&msg)
+\begin{DoxyCompactList}\small\item\em Конструктор. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Ошибка валидации данных. 
+
+Выбрасывается при передаче некорректных данных\+:
+\begin{DoxyItemize}
+\item пустое название или единица измерения
+\item неположительное количество
+\item неверный формат даты 
+\end{DoxyItemize}
+
+\label{doc-constructors}
+\Hypertarget{class_validation_error_doc-constructors}
+\doxysubsection{Конструктор(ы)}
+\Hypertarget{class_validation_error_adf8388fb3526b2a41a4ac7642f58f33e}\index{ValidationError@{ValidationError}!ValidationError@{ValidationError}}
+\index{ValidationError@{ValidationError}!ValidationError@{ValidationError}}
+\doxysubsubsection{\texorpdfstring{ValidationError()}{ValidationError()}}
+{\footnotesize\ttfamily \label{class_validation_error_adf8388fb3526b2a41a4ac7642f58f33e} 
+Validation\+Error\+::\+Validation\+Error (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{msg}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [explicit]}}
+
+
+
+Конструктор. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em msg} & Сообщение об ошибке. \\
+\hline
+\end{DoxyParams}
 
 
 Объявления и описания членов класса находятся в файле\+:\begin{DoxyCompactItemize}
 \item 
-src/exceptions.\+h\end{DoxyCompactItemize}
+src/\mbox{\hyperlink{exceptions_8h}{exceptions.\+h}}\end{DoxyCompactItemize}

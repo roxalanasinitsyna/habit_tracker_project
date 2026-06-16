@@ -23,7 +23,7 @@ std::vector<Habit> readHabits(const std::string& path);
  *
  * Формат: каждая строка содержит id_привычки;дата;количество.
  * @param path Путь к файлу.
- * @return std::map<int, std::map<std::string, int>> Карта отметок.
+ * @return std::map<int, std::map<std::string, int>> Словарь отметок.
  * @throw FileError если файл не удалось открыть.
  * @throw ParseError если строка имеет неверный формат.
  */
@@ -40,7 +40,7 @@ void writeHabits(const std::string& path, const std::vector<Habit>& habits);
 /**
  * @brief Записывает отметки выполнения в файл.
  * @param path Путь к файлу.
- * @param marks Карта отметок для записи.
+ * @param marks Словарь отметок для записи.
  * @throw FileError если файл не удалось создать или записать.
  */
 void writeMarks(const std::string& path,

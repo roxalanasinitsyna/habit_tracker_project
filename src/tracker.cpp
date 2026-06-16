@@ -123,7 +123,7 @@ std::vector<std::pair<Habit, int>> Tracker::getTopHabits(int n) const {
     for (const auto& [id, total] : sums) {
         if (count >= n) break;
         result.emplace_back(findHabit(id), total);
-        ++count;
+        count++;
     }
     return result;
 }
@@ -135,7 +135,7 @@ int Tracker::getStreak(int habit_id) const {
         return 0;
     }
 
-    const auto& dates_map = habit_marks_it->second;
+    const auto& dates_map {habit_marks_it->second};
     std::vector<std::string> dates;
     for (const auto& [date, _] : dates_map) {
         dates.push_back(date);
@@ -146,7 +146,7 @@ int Tracker::getStreak(int habit_id) const {
 
     auto parseDate = [](const std::string& date_str) -> std::tm {
         std::tm tm = {};
-        std::istringstream ss(date_str);
+        std::istringstream ss{date_str};
         ss >> tm.tm_year;
         ss.ignore(1);
         ss >> tm.tm_mon;
@@ -158,7 +158,7 @@ int Tracker::getStreak(int habit_id) const {
     };
 
     auto toTimeT = [](const std::tm& tm) -> std::time_t {
-        std::tm copy = tm;
+        std::tm copy {tm};
         return std::mktime(&copy);
     };
 
@@ -166,11 +166,11 @@ int Tracker::getStreak(int habit_id) const {
     std::time_t current {toTimeT(parseDate(dates[0]))};
     int streak {1};
 
-    for (size_t i = 1; i < dates.size(); ++i) {
-        std::time_t prev = toTimeT(parseDate(dates[i]));
-        std::time_t diff = current - prev;
+    for (size_t i {1}; i < dates.size(); i++) {
+        std::time_t prev {toTimeT(parseDate(dates[i]))};
+        std::time_t diff {current - prev};
         if (diff == seconds_per_day) {
-            ++streak;
+            streak++;
             current = prev;
         } else if (diff > seconds_per_day) {
             break;

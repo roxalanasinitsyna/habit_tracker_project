@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Habit Tracker: Класс ValidationError</title>
+<title>HabitITracker: Класс ValidationError</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -26,9 +26,8 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Habit Tracker
+   <div id="projectname">HabitITracker
    </div>
-   <div id="projectbrief">������ �������� �� C++</div>
   </td>
  </tr>
  </tbody>
@@ -92,6 +91,11 @@ $(function(){initNavTree('class_validation_error.html','','class_validation_erro
   <div class="headertitle"><div class="title">Класс ValidationError</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>Ошибка валидации данных.  
+ <a href="#details">Подробнее...</a></p>
+
+<p><code>#include &lt;<a class="el" href="exceptions_8h_source.html">exceptions.h</a>&gt;</code></p>
 <div class="dynheader">
 Граф наследования:ValidationError:</div>
 <div class="dyncontent">
@@ -101,9 +105,50 @@ $(function(){initNavTree('class_validation_error.html','','class_validation_erro
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Открытые члены</h2></td></tr>
-<tr class="memitem:adf8388fb3526b2a41a4ac7642f58f33e" id="r_adf8388fb3526b2a41a4ac7642f58f33e"><td class="memItemLeft" align="right" valign="top"><a id="adf8388fb3526b2a41a4ac7642f58f33e" name="adf8388fb3526b2a41a4ac7642f58f33e"></a>
-&#160;</td><td class="memItemRight" valign="bottom"><b>ValidationError</b> (const std::string &amp;msg)</td></tr>
+<tr class="memitem:adf8388fb3526b2a41a4ac7642f58f33e" id="r_adf8388fb3526b2a41a4ac7642f58f33e"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adf8388fb3526b2a41a4ac7642f58f33e">ValidationError</a> (const std::string &amp;msg)</td></tr>
+<tr class="memdesc:adf8388fb3526b2a41a4ac7642f58f33e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Конструктор.  <br /></td></tr>
 </table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Ошибка валидации данных. </p>
+<p>Выбрасывается при передаче некорректных данных:</p><ul>
+<li>пустое название или единица измерения</li>
+<li>неположительное количество</li>
+<li>неверный формат даты </li>
+</ul>
+</div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Конструктор(ы)</h2>
+<a id="adf8388fb3526b2a41a4ac7642f58f33e" name="adf8388fb3526b2a41a4ac7642f58f33e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adf8388fb3526b2a41a4ac7642f58f33e">&#9670;&#160;</a></span>ValidationError()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">ValidationError::ValidationError </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>msg</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel explicit">explicit</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Конструктор. </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">msg</td><td>Сообщение об ошибке. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
 <hr/>Объявления и описания членов класса находятся в файле:<ul>
 <li>src/<a class="el" href="exceptions_8h_source.html">exceptions.h</a></li>
 </ul>

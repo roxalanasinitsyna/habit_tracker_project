@@ -1,5 +1,14 @@
 \doxysection{Класс File\+Error}
 \hypertarget{class_file_error}{}\label{class_file_error}\index{FileError@{FileError}}
+
+
+Ошибка работы с файлами.  
+
+
+
+
+{\ttfamily \#include $<$exceptions.\+h$>$}
+
 Граф наследования\+:File\+Error\+:\begin{figure}[H]
 \begin{center}
 \leavevmode
@@ -9,11 +18,35 @@
 \doxysubsubsection*{Открытые члены}
 \begin{DoxyCompactItemize}
 \item 
-\Hypertarget{class_file_error_a9b4ecd2d4532873a424983b0321acba7}\label{class_file_error_a9b4ecd2d4532873a424983b0321acba7} 
-{\bfseries File\+Error} (const std\+::string \&msg)
-\end{DoxyCompactItemize}
+\mbox{\hyperlink{class_file_error_a9b4ecd2d4532873a424983b0321acba7}{File\+Error}} (const std\+::string \&msg)
+\begin{DoxyCompactList}\small\item\em Конструктор. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Ошибка работы с файлами. 
+
+Выбрасывается при невозможности открыть, создать или записать файл. 
+
+\label{doc-constructors}
+\Hypertarget{class_file_error_doc-constructors}
+\doxysubsection{Конструктор(ы)}
+\Hypertarget{class_file_error_a9b4ecd2d4532873a424983b0321acba7}\index{FileError@{FileError}!FileError@{FileError}}
+\index{FileError@{FileError}!FileError@{FileError}}
+\doxysubsubsection{\texorpdfstring{FileError()}{FileError()}}
+{\footnotesize\ttfamily \label{class_file_error_a9b4ecd2d4532873a424983b0321acba7} 
+File\+Error\+::\+File\+Error (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{msg}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [explicit]}}
+
+
+
+Конструктор. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em msg} & Сообщение об ошибке. \\
+\hline
+\end{DoxyParams}
 
 
 Объявления и описания членов класса находятся в файле\+:\begin{DoxyCompactItemize}
 \item 
-src/exceptions.\+h\end{DoxyCompactItemize}
+src/\mbox{\hyperlink{exceptions_8h}{exceptions.\+h}}\end{DoxyCompactItemize}

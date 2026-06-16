@@ -1,5 +1,14 @@
 \doxysection{Класс Parse\+Error}
 \hypertarget{class_parse_error}{}\label{class_parse_error}\index{ParseError@{ParseError}}
+
+
+Ошибка парсинга данных.  
+
+
+
+
+{\ttfamily \#include $<$exceptions.\+h$>$}
+
 Граф наследования\+:Parse\+Error\+:\begin{figure}[H]
 \begin{center}
 \leavevmode
@@ -9,11 +18,35 @@
 \doxysubsubsection*{Открытые члены}
 \begin{DoxyCompactItemize}
 \item 
-\Hypertarget{class_parse_error_a5f883aa5d0987a476110c08b7984d486}\label{class_parse_error_a5f883aa5d0987a476110c08b7984d486} 
-{\bfseries Parse\+Error} (const std\+::string \&msg)
-\end{DoxyCompactItemize}
+\mbox{\hyperlink{class_parse_error_a5f883aa5d0987a476110c08b7984d486}{Parse\+Error}} (const std\+::string \&msg)
+\begin{DoxyCompactList}\small\item\em Конструктор. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Ошибка парсинга данных. 
+
+Выбрасывается при неверном формате строки в файле. 
+
+\label{doc-constructors}
+\Hypertarget{class_parse_error_doc-constructors}
+\doxysubsection{Конструктор(ы)}
+\Hypertarget{class_parse_error_a5f883aa5d0987a476110c08b7984d486}\index{ParseError@{ParseError}!ParseError@{ParseError}}
+\index{ParseError@{ParseError}!ParseError@{ParseError}}
+\doxysubsubsection{\texorpdfstring{ParseError()}{ParseError()}}
+{\footnotesize\ttfamily \label{class_parse_error_a5f883aa5d0987a476110c08b7984d486} 
+Parse\+Error\+::\+Parse\+Error (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{msg}{}\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [explicit]}}
+
+
+
+Конструктор. 
+
+
+\begin{DoxyParams}{Аргументы}
+{\em msg} & Сообщение об ошибке. \\
+\hline
+\end{DoxyParams}
 
 
 Объявления и описания членов класса находятся в файле\+:\begin{DoxyCompactItemize}
 \item 
-src/exceptions.\+h\end{DoxyCompactItemize}
+src/\mbox{\hyperlink{exceptions_8h}{exceptions.\+h}}\end{DoxyCompactItemize}

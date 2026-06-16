@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Habit Tracker: Класс Tracker</title>
+<title>HabitITracker: Класс Tracker</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -26,9 +26,8 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Habit Tracker
+   <div id="projectname">HabitITracker
    </div>
-   <div id="projectbrief">������ �������� �� C++</div>
   </td>
  </tr>
  </tbody>
@@ -93,7 +92,7 @@ $(function(){initNavTree('class_tracker.html','','class_tracker-members'); });
 </div><!--header-->
 <div class="contents">
 
-<p>Ядро логики трекера привычек.  
+<p>Ядро логики проекта.  
  <a href="#details">Подробнее...</a></p>
 
 <p><code>#include &lt;<a class="el" href="tracker_8h_source.html">tracker.h</a>&gt;</code></p>
@@ -126,7 +125,7 @@ $(function(){initNavTree('class_tracker.html','','class_tracker-members'); });
 <tr class="memdesc:ac07cc63fb205584a97640bc6cb51ef80"><td class="mdescLeft">&#160;</td><td class="mdescRight">Находит привычку по идентификатору.  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
-<div class="textblock"><p>Ядро логики трекера привычек. </p>
+<div class="textblock"><p>Ядро логики проекта. </p>
 <p>Управляет списком привычек и ежедневными отметками. Не зависит от ввода-вывода — данные передаются и забираются через методы. </p>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Методы</h2>
 <a id="ac8fe999beefa67cfefd98c254cc79a45" name="ac8fe999beefa67cfefd98c254cc79a45"></a>
@@ -159,7 +158,7 @@ $(function(){initNavTree('class_tracker.html','','class_tracker-members'); });
 <dl class="section return"><dt>Возвращает</dt><dd>int Идентификатор созданной привычки. </dd></dl>
 <dl class="exception"><dt>Исключения</dt><dd>
   <table class="exception">
-    <tr><td class="paramname"><a class="el" href="class_validation_error.html">ValidationError</a></td><td>если название пустое. </td></tr>
+    <tr><td class="paramname"><a class="el" href="class_validation_error.html" title="Ошибка валидации данных.">ValidationError</a></td><td>если название пустое. </td></tr>
   </table>
   </dd>
 </dl>
@@ -195,8 +194,8 @@ $(function(){initNavTree('class_tracker.html','','class_tracker-members'); });
 </dl>
 <dl class="exception"><dt>Исключения</dt><dd>
   <table class="exception">
-    <tr><td class="paramname"><a class="el" href="class_not_found_error.html">NotFoundError</a></td><td>если привычка не найдена. </td></tr>
-    <tr><td class="paramname"><a class="el" href="class_validation_error.html">ValidationError</a></td><td>если название пустое. </td></tr>
+    <tr><td class="paramname"><a class="el" href="class_not_found_error.html" title="Объект не найден.">NotFoundError</a></td><td>если привычка не найдена. </td></tr>
+    <tr><td class="paramname"><a class="el" href="class_validation_error.html" title="Ошибка валидации данных.">ValidationError</a></td><td>если название пустое. </td></tr>
   </table>
   </dd>
 </dl>
@@ -232,8 +231,8 @@ $(function(){initNavTree('class_tracker.html','','class_tracker-members'); });
 </dl>
 <dl class="exception"><dt>Исключения</dt><dd>
   <table class="exception">
-    <tr><td class="paramname"><a class="el" href="class_not_found_error.html">NotFoundError</a></td><td>если привычка не найдена. </td></tr>
-    <tr><td class="paramname"><a class="el" href="class_validation_error.html">ValidationError</a></td><td>если единица измерения пустая. </td></tr>
+    <tr><td class="paramname"><a class="el" href="class_not_found_error.html" title="Объект не найден.">NotFoundError</a></td><td>если привычка не найдена. </td></tr>
+    <tr><td class="paramname"><a class="el" href="class_validation_error.html" title="Ошибка валидации данных.">ValidationError</a></td><td>если единица измерения пустая. </td></tr>
   </table>
   </dd>
 </dl>
@@ -275,8 +274,8 @@ $(function(){initNavTree('class_tracker.html','','class_tracker-members'); });
 </dl>
 <dl class="exception"><dt>Исключения</dt><dd>
   <table class="exception">
-    <tr><td class="paramname"><a class="el" href="class_not_found_error.html">NotFoundError</a></td><td>если привычка или отметка не найдены. </td></tr>
-    <tr><td class="paramname"><a class="el" href="class_validation_error.html">ValidationError</a></td><td>если new_amount &lt;= 0 или дата некорректна. </td></tr>
+    <tr><td class="paramname"><a class="el" href="class_not_found_error.html" title="Объект не найден.">NotFoundError</a></td><td>если привычка или отметка не найдены. </td></tr>
+    <tr><td class="paramname"><a class="el" href="class_validation_error.html" title="Ошибка валидации данных.">ValidationError</a></td><td>если new_amount &lt;= 0 или дата некорректна. </td></tr>
   </table>
   </dd>
 </dl>
@@ -308,7 +307,7 @@ $(function(){initNavTree('class_tracker.html','','class_tracker-members'); });
 <dl class="section return"><dt>Возвращает</dt><dd>const <a class="el" href="class_habit.html" title="Класс, представляющий одну привычку.">Habit</a>&amp; Ссылка на найденную привычку. </dd></dl>
 <dl class="exception"><dt>Исключения</dt><dd>
   <table class="exception">
-    <tr><td class="paramname"><a class="el" href="class_not_found_error.html">NotFoundError</a></td><td>если привычка не найдена. </td></tr>
+    <tr><td class="paramname"><a class="el" href="class_not_found_error.html" title="Объект не найден.">NotFoundError</a></td><td>если привычка не найдена. </td></tr>
   </table>
   </dd>
 </dl>
@@ -360,7 +359,7 @@ $(function(){initNavTree('class_tracker.html','','class_tracker-members'); });
 <dl class="section return"><dt>Возвращает</dt><dd><a class="el" href="struct_habit_stats.html" title="Структура для хранения статистики по привычке.">HabitStats</a> Структура с общей статистикой. </dd></dl>
 <dl class="exception"><dt>Исключения</dt><dd>
   <table class="exception">
-    <tr><td class="paramname"><a class="el" href="class_not_found_error.html">NotFoundError</a></td><td>если привычка не найдена. </td></tr>
+    <tr><td class="paramname"><a class="el" href="class_not_found_error.html" title="Объект не найден.">NotFoundError</a></td><td>если привычка не найдена. </td></tr>
   </table>
   </dd>
 </dl>
@@ -412,7 +411,7 @@ $(function(){initNavTree('class_tracker.html','','class_tracker-members'); });
 <dl class="section return"><dt>Возвращает</dt><dd>int Количество дней подряд, начиная с последней отметки. </dd></dl>
 <dl class="exception"><dt>Исключения</dt><dd>
   <table class="exception">
-    <tr><td class="paramname"><a class="el" href="class_not_found_error.html">NotFoundError</a></td><td>если привычка не найдена. </td></tr>
+    <tr><td class="paramname"><a class="el" href="class_not_found_error.html" title="Объект не найден.">NotFoundError</a></td><td>если привычка не найдена. </td></tr>
   </table>
   </dd>
 </dl>
@@ -468,7 +467,7 @@ $(function(){initNavTree('class_tracker.html','','class_tracker-members'); });
 <dl class="params"><dt>Аргументы</dt><dd>
   <table class="params">
     <tr><td class="paramname">habits</td><td>Список привычек. </td></tr>
-    <tr><td class="paramname">marks</td><td>Карта отметок. </td></tr>
+    <tr><td class="paramname">marks</td><td>Словарь отметок. </td></tr>
   </table>
   </dd>
 </dl>
@@ -510,8 +509,8 @@ $(function(){initNavTree('class_tracker.html','','class_tracker-members'); });
 </dl>
 <dl class="exception"><dt>Исключения</dt><dd>
   <table class="exception">
-    <tr><td class="paramname"><a class="el" href="class_not_found_error.html">NotFoundError</a></td><td>если привычка с habit_id не найдена. </td></tr>
-    <tr><td class="paramname"><a class="el" href="class_validation_error.html">ValidationError</a></td><td>если amount &lt;= 0 или дата некорректна. </td></tr>
+    <tr><td class="paramname"><a class="el" href="class_not_found_error.html" title="Объект не найден.">NotFoundError</a></td><td>если привычка с habit_id не найдена. </td></tr>
+    <tr><td class="paramname"><a class="el" href="class_validation_error.html" title="Ошибка валидации данных.">ValidationError</a></td><td>если amount &lt;= 0 или дата некорректна. </td></tr>
   </table>
   </dd>
 </dl>

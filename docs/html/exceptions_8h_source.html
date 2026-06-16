@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.15.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Habit Tracker: Исходный файл src/exceptions.h</title>
+<title>HabitITracker: Исходный файл src/exceptions.h</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -26,9 +26,8 @@
  <tbody>
  <tr id="projectrow">
   <td id="projectalign">
-   <div id="projectname">Habit Tracker
+   <div id="projectname">HabitITracker
    </div>
-   <div id="projectbrief">������ �������� �� C++</div>
   </td>
  </tr>
  </tbody>
@@ -92,48 +91,54 @@ $(function(){initNavTree('exceptions_8h_source.html','',''); });
   <div class="headertitle"><div class="title">exceptions.h</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span><span class="preprocessor">#ifndef HABIT_TRACKER_EXCEPTIONS_H</span></div>
-<div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#define HABIT_TRACKER_EXCEPTIONS_H</span></div>
-<div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span> </div>
-<div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &lt;stdexcept&gt;</span></div>
-<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;string&gt;</span></div>
-<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span> </div>
-<div class="foldopen" id="foldopen00007" data-start="{" data-end="};">
-<div class="line"><a id="l00007" name="l00007"></a><span class="lineno"><a class="line" href="class_file_error.html">    7</a></span><span class="keyword">class </span>FileError : <span class="keyword">public</span> std::runtime_error {</div>
-<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="keyword">public</span>:</div>
-<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span>    <span class="keyword">explicit</span> FileError(<span class="keyword">const</span> std::string&amp; msg) : std::runtime_error(msg) {}</div>
-<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span>};</div>
-</div>
+<a href="exceptions_8h.html">См. документацию.</a><div class="fragment"><div class="line"><a id="l00001" name="l00001"></a><span class="lineno">    1</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span> </div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="preprocessor">#ifndef HABIT_TRACKER_EXCEPTIONS_H</span></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span><span class="preprocessor">#define HABIT_TRACKER_EXCEPTIONS_H</span></div>
 <div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span> </div>
-<div class="foldopen" id="foldopen00012" data-start="{" data-end="};">
-<div class="line"><a id="l00012" name="l00012"></a><span class="lineno"><a class="line" href="class_parse_error.html">   12</a></span><span class="keyword">class </span>ParseError : <span class="keyword">public</span> std::runtime_error {</div>
-<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="keyword">public</span>:</div>
-<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>    <span class="keyword">explicit</span> ParseError(<span class="keyword">const</span> std::string&amp; msg) : std::runtime_error(msg) {}</div>
-<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>};</div>
+<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span><span class="preprocessor">#include &lt;stdexcept&gt;</span></div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span><span class="preprocessor">#include &lt;string&gt;</span></div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span></div>
+<div class="foldopen" id="foldopen00020" data-start="{" data-end="};">
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="class_file_error.html">   20</a></span><span class="keyword">class </span><a class="code hl_function" href="class_file_error.html#a9b4ecd2d4532873a424983b0321acba7">FileError</a> : <span class="keyword">public</span> std::runtime_error {</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno"><a class="line" href="class_file_error.html#a9b4ecd2d4532873a424983b0321acba7">   26</a></span>    <span class="keyword">explicit</span> <a class="code hl_function" href="class_file_error.html#a9b4ecd2d4532873a424983b0321acba7">FileError</a>(<span class="keyword">const</span> std::string&amp; msg) : std::runtime_error(msg) {}</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>};</div>
 </div>
-<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span> </div>
-<div class="foldopen" id="foldopen00017" data-start="{" data-end="};">
-<div class="line"><a id="l00017" name="l00017"></a><span class="lineno"><a class="line" href="class_not_found_error.html">   17</a></span><span class="keyword">class </span>NotFoundError : <span class="keyword">public</span> std::runtime_error {</div>
-<div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span><span class="keyword">public</span>:</div>
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span>    <span class="keyword">explicit</span> NotFoundError(<span class="keyword">const</span> std::string&amp; msg) : std::runtime_error(msg) {}</div>
-<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span>};</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span></div>
+<div class="foldopen" id="foldopen00034" data-start="{" data-end="};">
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno"><a class="line" href="class_parse_error.html">   34</a></span><span class="keyword">class </span><a class="code hl_function" href="class_parse_error.html#a5f883aa5d0987a476110c08b7984d486">ParseError</a> : <span class="keyword">public</span> std::runtime_error {</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno"><a class="line" href="class_parse_error.html#a5f883aa5d0987a476110c08b7984d486">   40</a></span>    <span class="keyword">explicit</span> <a class="code hl_function" href="class_parse_error.html#a5f883aa5d0987a476110c08b7984d486">ParseError</a>(<span class="keyword">const</span> std::string&amp; msg) : std::runtime_error(msg) {}</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>};</div>
 </div>
-<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span> </div>
-<div class="foldopen" id="foldopen00022" data-start="{" data-end="};">
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno"><a class="line" href="class_validation_error.html">   22</a></span><span class="keyword">class </span>ValidationError : <span class="keyword">public</span> std::runtime_error {</div>
-<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span><span class="keyword">public</span>:</div>
-<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>    <span class="keyword">explicit</span> ValidationError(<span class="keyword">const</span> std::string&amp; msg) : std::runtime_error(msg) {}</div>
-<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>};</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span></div>
+<div class="foldopen" id="foldopen00048" data-start="{" data-end="};">
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno"><a class="line" href="class_not_found_error.html">   48</a></span><span class="keyword">class </span><a class="code hl_function" href="class_not_found_error.html#a755bc9e1e609e9720e0f8ad0749fbd47">NotFoundError</a> : <span class="keyword">public</span> std::runtime_error {</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno"><a class="line" href="class_not_found_error.html#a755bc9e1e609e9720e0f8ad0749fbd47">   54</a></span>    <span class="keyword">explicit</span> <a class="code hl_function" href="class_not_found_error.html#a755bc9e1e609e9720e0f8ad0749fbd47">NotFoundError</a>(<span class="keyword">const</span> std::string&amp; msg) : std::runtime_error(msg) {}</div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span>};</div>
 </div>
-<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span> </div>
-<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span><span class="preprocessor">#endif </span><span class="comment">// HABIT_TRACKER_EXCEPTIONS_H</span></div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span></div>
+<div class="foldopen" id="foldopen00065" data-start="{" data-end="};">
+<div class="line"><a id="l00065" name="l00065"></a><span class="lineno"><a class="line" href="class_validation_error.html">   65</a></span><span class="keyword">class </span><a class="code hl_function" href="class_validation_error.html#adf8388fb3526b2a41a4ac7642f58f33e">ValidationError</a> : <span class="keyword">public</span> std::runtime_error {</div>
+<div class="line"><a id="l00066" name="l00066"></a><span class="lineno">   66</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00071" name="l00071"></a><span class="lineno"><a class="line" href="class_validation_error.html#adf8388fb3526b2a41a4ac7642f58f33e">   71</a></span>    <span class="keyword">explicit</span> <a class="code hl_function" href="class_validation_error.html#adf8388fb3526b2a41a4ac7642f58f33e">ValidationError</a>(<span class="keyword">const</span> std::string&amp; msg) : std::runtime_error(msg) {}</div>
+<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span>};</div>
+</div>
+<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span> </div>
+<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span><span class="preprocessor">#endif </span><span class="comment">// HABIT_TRACKER_EXCEPTIONS_H</span></div>
+<div class="ttc" id="aclass_file_error_html_a9b4ecd2d4532873a424983b0321acba7"><div class="ttname"><a href="class_file_error.html#a9b4ecd2d4532873a424983b0321acba7">FileError::FileError</a></div><div class="ttdeci">FileError(const std::string &amp;msg)</div><div class="ttdoc">Конструктор.</div><div class="ttdef"><b>Определения</b> exceptions.h:26</div></div>
+<div class="ttc" id="aclass_not_found_error_html_a755bc9e1e609e9720e0f8ad0749fbd47"><div class="ttname"><a href="class_not_found_error.html#a755bc9e1e609e9720e0f8ad0749fbd47">NotFoundError::NotFoundError</a></div><div class="ttdeci">NotFoundError(const std::string &amp;msg)</div><div class="ttdoc">Конструктор.</div><div class="ttdef"><b>Определения</b> exceptions.h:54</div></div>
+<div class="ttc" id="aclass_parse_error_html_a5f883aa5d0987a476110c08b7984d486"><div class="ttname"><a href="class_parse_error.html#a5f883aa5d0987a476110c08b7984d486">ParseError::ParseError</a></div><div class="ttdeci">ParseError(const std::string &amp;msg)</div><div class="ttdoc">Конструктор.</div><div class="ttdef"><b>Определения</b> exceptions.h:40</div></div>
+<div class="ttc" id="aclass_validation_error_html_adf8388fb3526b2a41a4ac7642f58f33e"><div class="ttname"><a href="class_validation_error.html#adf8388fb3526b2a41a4ac7642f58f33e">ValidationError::ValidationError</a></div><div class="ttdeci">ValidationError(const std::string &amp;msg)</div><div class="ttdoc">Конструктор.</div><div class="ttdef"><b>Определения</b> exceptions.h:71</div></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><b>src</b></li><li class="navelem"><b>exceptions.h</b></li>
+    <li class="navelem"><b>src</b></li><li class="navelem"><a href="exceptions_8h.html">exceptions.h</a></li>
     <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.15.0 </li>
   </ul>
 </div>

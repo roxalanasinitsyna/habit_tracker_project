@@ -24,7 +24,7 @@
 */
 var NAVTREE =
 [
-  [ "Habit Tracker", "index.html", [
+  [ "HabitITracker", "index.html", [
     [ "Классы", "annotated.html", [
       [ "Классы", "annotated.html", "annotated_dup" ],
       [ "Алфавитный указатель классов", "classes.html", null ],

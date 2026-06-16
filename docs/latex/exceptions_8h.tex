@@ -1,0 +1,26 @@
+\doxysection{Файл src/exceptions.h}
+\hypertarget{exceptions_8h}{}\label{exceptions_8h}\index{src/exceptions.h@{src/exceptions.h}}
+
+
+Пользовательские исключения для трекера привычек.  
+
+
+{\ttfamily \#include $<$stdexcept$>$}\newline
+{\ttfamily \#include $<$string$>$}\newline
+\doxysubsubsection*{Классы}
+\begin{DoxyCompactItemize}
+\item 
+class \mbox{\hyperlink{class_file_error}{File\+Error}}
+\begin{DoxyCompactList}\small\item\em Ошибка работы с файлами. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{class_parse_error}{Parse\+Error}}
+\begin{DoxyCompactList}\small\item\em Ошибка парсинга данных. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{class_not_found_error}{Not\+Found\+Error}}
+\begin{DoxyCompactList}\small\item\em Объект не найден. \end{DoxyCompactList}\item 
+class \mbox{\hyperlink{class_validation_error}{Validation\+Error}}
+\begin{DoxyCompactList}\small\item\em Ошибка валидации данных. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Подробное описание}
+Пользовательские исключения для трекера привычек. 
+
+Содержит иерархию классов исключений, используемых в проекте. Все исключения наследуются от std\+::runtime\+\_\+error. 

@@ -12,7 +12,7 @@ TEST_CASE("addHabit") {
     Tracker tracker;
 
     SUBCASE("Positive: adding a habit") {
-        int id = tracker.addHabit("Reading", "pages");
+        int id {tracker.addHabit("Reading", "pages")};
         CHECK(id > 0);
         CHECK(tracker.getHabits().size() == 1);
         CHECK(tracker.getHabits()[0].getName() == "Reading");
@@ -32,9 +32,9 @@ TEST_CASE("markHabit") {
     Tracker tracker;
 
     SUBCASE("Positive: mark of completion") {
-        int id = tracker.addHabit("Running", "kilometers");
+        int id {tracker.addHabit("Running", "kilometers")};
         tracker.markHabit(id, "2026-05-28", 5);
-        const auto& marks = tracker.getMarks();
+        const auto& marks {tracker.getMarks()};
         CHECK(marks.at(id).at("2026-05-28") == 5);
     }
 
@@ -43,13 +43,13 @@ TEST_CASE("markHabit") {
     }
 
     SUBCASE("Negative: non-positive quantity") {
-        int id = tracker.addHabit("Running", "kilometers");
+        int id {tracker.addHabit("Running", "kilometers")};
         CHECK_THROWS_AS(tracker.markHabit(id, "2026-05-28", 0), ValidationError);
         CHECK_THROWS_AS(tracker.markHabit(id, "2026-05-28", -3), ValidationError);
     }
 
     SUBCASE("Negative: incorrect date format") {
-        int id = tracker.addHabit("Running", "kilometers");
+        int id {tracker.addHabit("Running", "kilometers")};
         CHECK_THROWS_AS(tracker.markHabit(id, "2026/05/28", 5), ValidationError);
         CHECK_THROWS_AS(tracker.markHabit(id, "28-05-2026", 5), ValidationError);
     }
@@ -59,37 +59,37 @@ TEST_CASE("getStreak") {
     Tracker tracker;
 
     SUBCASE("Positive: several days in a row") {
-        int id = tracker.addHabit("Water", "glasses");
+        int id {tracker.addHabit("Water", "glasses")};
         tracker.markHabit(id, "2026-05-28", 8);
         tracker.markHabit(id, "2026-05-27", 7);
         tracker.markHabit(id, "2026-05-26", 6);
-        int streak = tracker.getStreak(id);
+        int streak {tracker.getStreak(id)};
         CHECK(streak == 3);
     }
 
     SUBCASE("Positive: one day") {
-        int id = tracker.addHabit("Water", "glasses");
+        int id {tracker.addHabit("Water", "glasses")};
         tracker.markHabit(id, "2026-05-28", 8);
-        int streak = tracker.getStreak(id);
+        int streak {tracker.getStreak(id)};
         CHECK(streak == 1);
     }
 
     SUBCASE("Negative: no marks") {
-        int id = tracker.addHabit("Water", "glasses");
-        int streak = tracker.getStreak(id);
+        int id {tracker.addHabit("Water", "glasses")};
+        int streak {tracker.getStreak(id)};
         CHECK(streak == 0);
     }
 
     SUBCASE("Negative: the strike is aborted") {
-        int id = tracker.addHabit("Water", "glasses");
+        int id {tracker.addHabit("Water", "glasses")};
         tracker.markHabit(id, "2026-05-28", 8);
         tracker.markHabit(id, "2026-05-26", 6);
-        int streak = tracker.getStreak(id);
+        int streak {tracker.getStreak(id)};
         CHECK(streak == 1);
     }
 
-    SUBCASE("Marginal: marks in reverse order") {
-        int id = tracker.addHabit("Meditation", "minutes");
+    SUBCASE("Marks in reverse order") {
+        int id {tracker.addHabit("Meditation", "minutes")};
         tracker.markHabit(id, "2026-05-26", 10);
         tracker.markHabit(id, "2026-05-28", 10);
         tracker.markHabit(id, "2026-05-27", 10);
@@ -105,15 +105,15 @@ TEST_CASE("editMark") {
     Tracker tracker;
 
     SUBCASE("Positive: editing the mark") {
-        int id = tracker.addHabit("Reading", "pages");
+        int id {tracker.addHabit("Reading", "pages")};
         tracker.markHabit(id, "2026-05-28", 30);
         tracker.editMark(id, "2026-05-28", 50);
-        const auto& marks = tracker.getMarks();
+        const auto& marks {tracker.getMarks()};
         CHECK(marks.at(id).at("2026-05-28") == 50);
     }
 
     SUBCASE("Negative: editing a non-existent mark") {
-        int id = tracker.addHabit("Reading", "pages");
+        int id {tracker.addHabit("Reading", "pages")};
         CHECK_THROWS_AS(tracker.editMark(id, "2026-05-28", 30), NotFoundError);
     }
 }
@@ -122,13 +122,13 @@ TEST_CASE("editHabitName") {
     Tracker tracker;
 
     SUBCASE("Positive: name change") {
-        int id = tracker.addHabit("Old", "pc");
+        int id {tracker.addHabit("Old", "pc")};
         tracker.editHabitName(id, "New");
         CHECK(tracker.findHabit(id).getName() == "New");
     }
 
     SUBCASE("Negative: empty name") {
-        int id = tracker.addHabit("New", "pc");
+        int id {tracker.addHabit("New", "pc")};
         CHECK_THROWS_AS(tracker.editHabitName(id, ""), ValidationError);
     }
 
@@ -141,13 +141,13 @@ TEST_CASE("editHabitUnit") {
     Tracker tracker;
 
     SUBCASE("Positive: changing the unit of measurement") {
-        int id = tracker.addHabit("Habit", "old");
+        int id {tracker.addHabit("Habit", "old")};
         tracker.editHabitUnit(id, "new");
         CHECK(tracker.findHabit(id).getUnit() == "new");
     }
 
     SUBCASE("Negative: an empty unit") {
-        int id = tracker.addHabit("Habit", "pc");
+        int id {tracker.addHabit("Habit", "pc")};
         CHECK_THROWS_AS(tracker.editHabitUnit(id, ""), ValidationError);
     }
 }
@@ -156,7 +156,7 @@ TEST_CASE("getHabitStats") {
     Tracker tracker;
 
     SUBCASE("Positive: counting statistics") {
-        int id = tracker.addHabit("Sport", "hours");
+        int id {tracker.addHabit("Sport", "hours")};
         tracker.markHabit(id, "2026-05-26", 2);
         tracker.markHabit(id, "2026-05-27", 3);
         tracker.markHabit(id, "2026-05-28", 5);
@@ -167,8 +167,8 @@ TEST_CASE("getHabitStats") {
     }
 
     SUBCASE("Positive: no marks") {
-        int id = tracker.addHabit("Yoga", "minutes");
-        HabitStats stats = tracker.getHabitStats(id);
+        int id { tracker.addHabit("Yoga", "minutes")};
+        HabitStats stats {tracker.getHabitStats(id)};
         CHECK(stats.total_units == 0);
         CHECK(stats.total_days == 0);
         CHECK(stats.avg_per_day == 0.0);
@@ -183,41 +183,41 @@ TEST_CASE("getTopHabits") {
     Tracker tracker;
 
     SUBCASE("Empty tracker") {
-        auto top = tracker.getTopHabits(5);
+        auto top {tracker.getTopHabits(5)};
         CHECK(top.empty());
     }
 
     SUBCASE("One habit") {
-        int id = tracker.addHabit("Reading", "pages");
+        int id {tracker.addHabit("Reading", "pages")};
         tracker.markHabit(id, "2026-05-28", 30);
         tracker.markHabit(id, "2026-05-27", 20);
-        auto top = tracker.getTopHabits(5);
+        auto top {tracker.getTopHabits(5)};
         CHECK(top.size() == 1);
         CHECK(top[0].first.getName() == "Reading");
         CHECK(top[0].second == 50);
     }
 
     SUBCASE("Sort in descending order") {
-        int id1 = tracker.addHabit("Reading", "pages");
-        int id2 = tracker.addHabit("Water", "glasses");
-        int id3 = tracker.addHabit("Running", "kilometers");
+        int id1 {tracker.addHabit("Reading", "pages")};
+        int id2 {tracker.addHabit("Water", "glasses")};
+        int id3 {tracker.addHabit("Running", "kilometers")};
         tracker.markHabit(id1, "2026-05-28", 10);
         tracker.markHabit(id2, "2026-05-28", 50);
         tracker.markHabit(id3, "2026-05-28", 30);
-        auto top = tracker.getTopHabits(3);
+        auto top {tracker.getTopHabits(3)};
         CHECK(top[0].first.getName() == "Water");
         CHECK(top[1].first.getName() == "Running");
         CHECK(top[2].first.getName() == "Reading");
     }
 
     SUBCASE("Limiting the number of n") {
-        int id1 = tracker.addHabit("A", "pc");
-        int id2 = tracker.addHabit("B", "pc");
-        int id3 = tracker.addHabit("C", "pc");
+        int id1 {tracker.addHabit("A", "pc")};
+        int id2 {tracker.addHabit("B", "pc")};
+        int id3 {tracker.addHabit("C", "pc")};
         tracker.markHabit(id1, "2026-05-28", 100);
         tracker.markHabit(id2, "2026-05-28", 200);
         tracker.markHabit(id3, "2026-05-28", 300);
-        auto top = tracker.getTopHabits(1);
+        auto top {tracker.getTopHabits(1)};
         CHECK(top.size() == 1);
         CHECK(top[0].first.getName() == "C");
     }
@@ -227,8 +227,8 @@ TEST_CASE("findHabit") {
     Tracker tracker;
 
     SUBCASE("Positive: habit is found") {
-        int id = tracker.addHabit("Swimming", "metres");
-        const auto& habit = tracker.findHabit(id);
+        int id {tracker.addHabit("Swimming", "metres")};
+        const auto& habit {tracker.findHabit(id)};
         CHECK(habit.getName() == "Swimming");
         CHECK(habit.getUnit() == "metres");
     }
@@ -259,15 +259,15 @@ TEST_CASE("loadData") {
 }
 
 TEST_CASE("readHabits") {
-    const std::string test_file = "test_habits.txt";
+    const std::string test_file {"test_habits.txt"};
 
     SUBCASE("Positive: correct file") {
-        std::ofstream out(test_file);
+        std::ofstream out{test_file};
         out << "1;Reading;Pages\n";
         out << "2;Water;Glasses\n";
         out.close();
 
-        auto habits = readHabits(test_file);
+        auto habits {readHabits(test_file)};
         CHECK(habits.size() == 2);
         CHECK(habits[0].getId() == 1);
         CHECK(habits[0].getName() == "Reading");
@@ -278,7 +278,7 @@ TEST_CASE("readHabits") {
     }
 
     SUBCASE("Negative: invalid string format") {
-        std::ofstream out(test_file);
+        std::ofstream out{test_file};
         out << "1;Only two fields\n";
         out.close();
 
@@ -293,14 +293,14 @@ TEST_CASE("readHabits") {
 }
 
 TEST_CASE("writeHabits + readHabits") {
-    const std::string test_file = "test_write_habits.txt";
+    const std::string test_file {"test_write_habits.txt"};
 
     std::vector<Habit> habits;
     habits.emplace_back(1, "Running", "km");
     habits.emplace_back(2, "Sleep", "hours");
 
     writeHabits(test_file, habits);
-    auto loaded = readHabits(test_file);
+    auto loaded {readHabits(test_file)};
 
     CHECK(loaded.size() == 2);
     CHECK(loaded[0].getId() == 1);
