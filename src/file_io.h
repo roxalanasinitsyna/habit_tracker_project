@@ -16,7 +16,7 @@
  * @throw FileError если файл не удалось открыть.
  * @throw ParseError если строка имеет неверный формат.
  */
-std::vector<Habit> readHabits(const std::string& path);
+std::vector<Habit> readHabits(const std::string &path);
 
 /**
  * @brief Читает отметки выполнения из файла.
@@ -27,7 +27,7 @@ std::vector<Habit> readHabits(const std::string& path);
  * @throw FileError если файл не удалось открыть.
  * @throw ParseError если строка имеет неверный формат.
  */
-std::map<int, std::map<std::string, int>> readMarks(const std::string& path);
+std::map<int, std::map<std::string, int>> readMarks(const std::string &path);
 
 /**
  * @brief Записывает список привычек в файл.
@@ -35,7 +35,7 @@ std::map<int, std::map<std::string, int>> readMarks(const std::string& path);
  * @param habits Вектор привычек для записи.
  * @throw FileError если файл не удалось создать или записать.
  */
-void writeHabits(const std::string& path, const std::vector<Habit>& habits);
+void writeHabits(const std::string &path, const std::vector<Habit> &habits);
 
 /**
  * @brief Записывает отметки выполнения в файл.
@@ -43,7 +43,7 @@ void writeHabits(const std::string& path, const std::vector<Habit>& habits);
  * @param marks Словарь отметок для записи.
  * @throw FileError если файл не удалось создать или записать.
  */
-void writeMarks(const std::string& path,
-                const std::map<int, std::map<std::string, int>>& marks);
+void writeMarks(const std::string &path,
+                const std::map<int, std::map<std::string, int>> &marks);
 
 #endif

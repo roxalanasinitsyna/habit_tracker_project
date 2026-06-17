@@ -23,6 +23,6 @@ std::string getTodayDate();
  * @param habits_path Путь к файлу привычек.
  * @param marks_path Путь к файлу отметок.
  */
-void runCLI(const std::string& habits_path, const std::string& marks_path);
+void runCLI(const std::string &habits_path, const std::string &marks_path);
 
 #endif

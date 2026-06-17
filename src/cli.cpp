@@ -113,7 +113,7 @@ void runCLI(const std::string& habits_path, const std::string& marks_path) {
                 std::cout << "\nTop-" << n << " habits:\n";
                 for (size_t i {0}; i < top.size(); ++i) {
                     std::cout << i + 1 << ". " << top[i].first.getName()
-                              << " — " << top[i].second << " "
+                              << " - " << top[i].second << " "
                               << top[i].first.getUnit() << "\n";
                 }
 
@@ -134,7 +134,7 @@ void runCLI(const std::string& habits_path, const std::string& marks_path) {
                 int id {std::stoi(id_str)};
                 HabitStats stats {tracker.getHabitStats(id)};
                 const auto& habit {tracker.findHabit(id)};
-                std::cout << "\n=== Statistics for \"" << habit.getName() << "\" ===\n";
+                std::cout << "\nStatistics for \"" << habit.getName() << "\"\n";
                 std::cout << "Total completed: " << stats.total_units << " " << habit.getUnit() << "\n";
                 std::cout << "Days with marks: " << stats.total_days << "\n";
                 std::cout << "Average per day: " << stats.avg_per_day << " " << habit.getUnit() << "\n";
