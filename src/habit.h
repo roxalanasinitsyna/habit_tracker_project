@@ -49,9 +49,9 @@ public:
   void setUnit(const std::string &unit);
 
 private:
-  int id_;
-  std::string name_;
-  std::string unit_;
+  int id_;          ///< Уникальный идентификатор привычки
+  std::string name_; ///< Название привычки
+  std::string unit_; ///< Единица измерения привычки
 };
 
 #endif
